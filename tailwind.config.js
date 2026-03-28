@@ -60,13 +60,10 @@ export default {
                     DEFAULT: 'hsl(var(--card))',
                     foreground: 'hsl(var(--card-foreground))'
                 },
-                education: {
-                    blue: 'hsl(var(--education-blue))',
-                    green: 'hsl(var(--education-green))'
-                },
-                success: 'hsl(var(--success))',
-                warning: 'hsl(var(--warning))',
-                info: 'hsl(var(--info))',
+                'electric-blue': '#00F0FF',
+                'toxic-green': '#39FF14',
+                'warning-orange': '#FF6B35',
+                'deep-purple': '#9D4EDD',
                 sidebar: {
                     DEFAULT: 'hsl(var(--sidebar-background))',
                     background: 'hsl(var(--sidebar-background))',
@@ -85,6 +82,12 @@ export default {
                     '4': 'hsl(var(--chart-4))',
                     '5': 'hsl(var(--chart-5))'
                 }
+            },
+            fontFamily: {
+                orbitron: ['Orbitron', 'sans-serif'],
+                rajdhani: ['Rajdhani', 'sans-serif'],
+                jetbrains: ['JetBrains Mono', 'monospace'],
+                'space-grotesk': ['Space Grotesk', 'sans-serif'],
             },
             borderRadius: {
                 lg: 'var(--radius)',
