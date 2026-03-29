@@ -138,7 +138,7 @@ const About: React.FC = () => {
               </h3>
               <p className="text-muted-foreground leading-relaxed font-rajdhani text-lg">
                 Organized HACKAURA 2026, a 24-hour national-level hackathon with
-                83+ teams and 300+ participants across 24 institutions.
+                83+ teams and 300+ participants across 25 institutions.
                 Currently developing autonomous trading systems with
                 ATR-adaptive risk management. My goal is to build secure,
                 intelligent systems that solve real-world problems.
@@ -170,7 +170,7 @@ const About: React.FC = () => {
               </div>
               <div className="bg-muted/30 border border-white/5 p-4 rounded-lg">
                 <span className="text-3xl font-bold text-accent font-orbitron">
-                  <Counter value={24} />
+                  <Counter value={25} />
                 </span>
                 <p className="text-xs uppercase tracking-widest text-muted-foreground">
                   Institutions Reached

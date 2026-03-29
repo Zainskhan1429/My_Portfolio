@@ -19,9 +19,8 @@ const experience: ExperienceNode[] = [
     id: 1,
     title: "HACKAURA 2026 Coordinator",
     date: "March 12–13, 2026",
-    content:
-      "Organized HACKAURA 2026, a 24-hour national-level hackathon at VSMSRKIT Nipani. Led team coordination for 83+ teams and 300+ participants across 5 institutions. Managed registrations, CSV analysis, event logistics, and post-event documentation.",
-    metrics: ["300+ Participants", "83 Teams", "5 Institutions", "24 Hours"],
+    content: 'Organized HACKAURA 2026, a 24-hour national-level hackathon at VSMSRKIT Nipani. Led team coordination for 83+ teams and 300+ participants across 25 institutions. Managed registrations, CSV analysis, event logistics, and post-event documentation.',
+    metrics: ['300+ Participants', '83 Teams', '25 Institutions', '24 Hours'],
     color: "#9D4EDD",
     glow: "rgba(157, 78, 221, 0.4)",
   },
