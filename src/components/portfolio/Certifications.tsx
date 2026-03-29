@@ -208,7 +208,7 @@ const Certifications: React.FC = () => {
             <div className="text-xs uppercase tracking-widest text-muted-foreground mt-2">Verified Credentials</div>
           </div>
           <div>
-            <div className="text-3xl font-bold font-orbitron text-secondary">5 DAYS</div>
+            <div className="text-3xl font-bold font-orbitron text-secondary">70 DAYS</div>
             <div className="text-xs uppercase tracking-widest text-muted-foreground mt-2">Earned Duration</div>
           </div>
           <div>

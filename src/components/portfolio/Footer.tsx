@@ -33,10 +33,10 @@ const Footer: React.FC = () => {
 
           <div className="flex flex-col items-center md:items-end gap-4">
             <div className="flex gap-6">
-              <a href="https://github.com/mudassiralladatkhan" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><Github size={20} /></a>
-              <a href="#" className="text-muted-foreground hover:text-primary transition-colors"><Linkedin size={20} /></a>
-              <a href="mailto:zainskhan587@gmail.com" className="text-muted-foreground hover:text-primary transition-colors"><Mail size={20} /></a>
-              <a href="#" className="text-muted-foreground hover:text-primary transition-colors"><Twitter size={20} /></a>
+              <a href="https://github.com/mudassiralladatkhan" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors" aria-label="GitHub Profile"><Github size={20} /></a>
+              <a href="https://www.linkedin.com/in/mudassir-alladatkhan-113b12313" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors" aria-label="LinkedIn Profile"><Linkedin size={20} /></a>
+              <a href="mailto:zainskhan587@gmail.com" className="text-muted-foreground hover:text-primary transition-colors" aria-label="Email Me"><Mail size={20} /></a>
+              <a href="#" className="text-muted-foreground hover:text-primary transition-colors" aria-label="Twitter Profile"><Twitter size={20} /></a>
             </div>
             <Button 
               variant="outline" 

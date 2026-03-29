@@ -23,7 +23,7 @@ const Contact: React.FC = () => {
     'ESTABLISH CONNECTION:',
     'Email: zainskhan587@gmail.com',
     'GitHub: github.com/mudassiralladatkhan',
-    'LinkedIn: [LinkedIn URL placeholder]',
+    'LinkedIn: linkedin.com/in/mudassir-alladatkhan-113b12313',
     'Waiting for input...'
   ]);
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -60,9 +60,9 @@ const Contact: React.FC = () => {
 
   const socialLinks = [
     { icon: <Github size={24} />, url: 'https://github.com/mudassiralladatkhan', color: '#00F0FF', label: 'GitHub' },
-    { icon: <Linkedin size={24} />, url: '#', color: '#0077B5', label: 'LinkedIn' },
+    { icon: <Linkedin size={24} />, url: 'https://www.linkedin.com/in/mudassir-alladatkhan-113b12313', color: '#0077B5', label: 'LinkedIn' },
     { icon: <Mail size={24} />, url: 'mailto:zainskhan587@gmail.com', color: '#FF6B35', label: 'Email' },
-    { icon: <Instagram size={24} />, url: '#', color: '#E4405F', label: 'Instagram' }
+    { icon: <Instagram size={24} />, url: 'https://www.instagram.com/mudassir__.017', color: '#E4405F', label: 'Instagram' }
   ];
 
   return (
@@ -132,6 +132,7 @@ const Contact: React.FC = () => {
                     href={social.url}
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label={social.label}
                     whileHover={{ scale: 1.2, rotate: 12 }}
                     className="text-muted-foreground hover:text-primary transition-colors cursor-pointer"
                     style={{ '--hover-color': social.color } as any}

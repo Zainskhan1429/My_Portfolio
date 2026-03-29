@@ -100,6 +100,7 @@ const Navbar: React.FC = () => {
         <button
           className="lg:hidden p-2 text-primary"
           onClick={() => setIsOpen(!isOpen)}
+          aria-label={isOpen ? "Close menu" : "Open menu"}
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -141,9 +142,9 @@ const Navbar: React.FC = () => {
                 transition={{ delay: 0.7 }}
                 className="flex gap-8"
               >
-                <a href="https://github.com/mudassiralladatkhan" target="_blank" rel="noopener noreferrer" className="text-primary"><Github size={24} /></a>
-                <a href="#" className="text-primary"><Linkedin size={24} /></a>
-                <a href="mailto:zainskhan587@gmail.com" className="text-primary"><Mail size={24} /></a>
+                <a href="https://github.com/mudassiralladatkhan" target="_blank" rel="noopener noreferrer" className="text-primary" aria-label="GitHub Profile"><Github size={24} /></a>
+                <a href="https://www.linkedin.com/in/mudassir-alladatkhan-113b12313" target="_blank" rel="noopener noreferrer" className="text-primary" aria-label="LinkedIn Profile"><Linkedin size={24} /></a>
+                <a href="mailto:zainskhan587@gmail.com" className="text-primary" aria-label="Send Email"><Mail size={24} /></a>
               </motion.div>
               <motion.div
                 initial={{ opacity: 0, y: 20 }}

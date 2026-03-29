@@ -64,7 +64,7 @@ const About: React.FC = () => {
                 style={{ backfaceVisibility: "hidden" }}
               >
                 <img
-                  src="https://miaoda-site-img.s3cdn.medo.dev/images/KLing_5047bccd-9e84-4df3-a347-a47de23a5e53.jpg"
+                  src="/images/mudassir.jpg"
                   alt="Mudassir Alladatkhan"
                   className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
                 />

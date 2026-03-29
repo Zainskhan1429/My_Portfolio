@@ -1,16 +1,18 @@
-import React, { useState, useEffect, Suspense } from 'react';
+import React, { useState, useEffect, Suspense, lazy } from 'react';
 import Hero from '@/components/portfolio/Hero';
-import About from '@/components/portfolio/About';
-import Projects from '@/components/portfolio/Projects';
-import Skills from '@/components/portfolio/Skills';
-import Certifications from '@/components/portfolio/Certifications';
-import Experience from '@/components/portfolio/Experience';
-import Contact from '@/components/portfolio/Contact';
-import Footer from '@/components/portfolio/Footer';
 import Navbar from '@/components/portfolio/Navbar';
 import ScrollProgress from '@/components/portfolio/ScrollProgress';
 import LoadingScreen from '@/components/portfolio/LoadingScreen';
 import KonamiCode from '@/components/portfolio/KonamiCode';
+
+// Lazy load sections below the fold to improve performance
+const About = lazy(() => import('@/components/portfolio/About'));
+const Projects = lazy(() => import('@/components/portfolio/Projects'));
+const Skills = lazy(() => import('@/components/portfolio/Skills'));
+const Certifications = lazy(() => import('@/components/portfolio/Certifications'));
+const Experience = lazy(() => import('@/components/portfolio/Experience'));
+const Contact = lazy(() => import('@/components/portfolio/Contact'));
+const Footer = lazy(() => import('@/components/portfolio/Footer'));
 
 const Portfolio: React.FC = () => {
   const [loading, setLoading] = useState(true);

@@ -19,8 +19,8 @@ const experience: ExperienceNode[] = [
     id: 1,
     title: 'HACKAURA 2026 Coordinator',
     date: 'March 12–13, 2026',
-    content: 'Organized HACKAURA 2026, a 24-hour national-level hackathon at VSMSRKIT Nipani. Led team coordination for 83+ teams and 300+ participants across 24 institutions. Managed registrations, CSV analysis, event logistics, and post-event documentation.',
-    metrics: ['300+ Participants', '83 Teams', '24 Institutions', '24 Hours'],
+    content: 'Organized HACKAURA 2026, a 24-hour national-level hackathon at VSMSRKIT Nipani. Led team coordination for 83+ teams and 300+ participants across 5 institutions. Managed registrations, CSV analysis, event logistics, and post-event documentation.',
+    metrics: ['300+ Participants', '83 Teams', '5 Institutions', '24 Hours'],
     color: '#9D4EDD',
     glow: 'rgba(157, 78, 221, 0.4)'
   },
@@ -47,8 +47,8 @@ const experience: ExperienceNode[] = [
     id: 4,
     title: 'Certification Sprint',
     date: 'February 10–15, 2026',
-    content: 'Completed 20 professional certifications in 5 days across AWS, Azure, AI/ML, Agentic AI, Frontend Development, and Computer Science fundamentals.',
-    metrics: ['20 Certs', '5 Days'],
+    content: 'Completed 20 professional certifications in 70 days across AWS, Azure, AI/ML, Agentic AI, Frontend Development, and Computer Science fundamentals.',
+    metrics: ['20 Certs', '70 Days'],
     color: '#FF6B35',
     glow: 'rgba(255, 107, 53, 0.4)'
   },
