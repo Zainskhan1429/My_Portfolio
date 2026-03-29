@@ -65,7 +65,7 @@ const About: React.FC = () => {
           {/* 3D Card Flip Component */}
           <div className="perspective-1000 flex justify-center items-center">
             <motion.div
-              className="relative w-72 h-96 md:w-96 md:h-[500px] cursor-pointer"
+              className="group relative w-72 h-96 md:w-96 md:h-[500px] cursor-pointer"
               animate={{ rotateY: isFlipped ? 180 : 0 }}
               transition={{
                 duration: 0.6,
@@ -84,7 +84,7 @@ const About: React.FC = () => {
                 <img
                   src="/images/mudassir.jpg"
                   alt="Mudassir Alladatkhan"
-                  className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
+                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-60" />
                 <div className="absolute bottom-6 left-6">
