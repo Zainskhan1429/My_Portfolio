@@ -16,9 +16,7 @@ const PageMeta = ({
 
 export const AppWrapper = ({ children }: { children: React.ReactNode }) => (
   <HelmetProvider>
-    <TooltipProvider>
-      {children}
-    </TooltipProvider>
+    <TooltipProvider>{children}</TooltipProvider>
   </HelmetProvider>
 );
 

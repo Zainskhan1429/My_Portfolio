@@ -1,57 +1,85 @@
-import React, { useState, useEffect, useRef } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Github, Linkedin, Mail, Instagram, Send, Terminal, Shield, MessageSquare, User } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Textarea } from '@/components/ui/textarea';
-import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
-import { zodResolver } from '@hookform/resolvers/zod';
-import { useForm } from 'react-hook-form';
-import * as z from 'zod';
-import confetti from 'canvas-confetti';
+import React, { useState, useEffect, useRef } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import {
+  Github,
+  Linkedin,
+  Mail,
+  Instagram,
+  Send,
+  Terminal,
+  Shield,
+  MessageSquare,
+  User,
+} from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import {
+  Form,
+  FormControl,
+  FormField,
+  FormItem,
+  FormLabel,
+  FormMessage,
+} from "@/components/ui/form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { useForm } from "react-hook-form";
+import * as z from "zod";
+import confetti from "canvas-confetti";
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "Name must be at least 2 characters." }),
   email: z.string().email({ message: "Invalid email address." }),
-  message: z.string().min(10, { message: "Message must be at least 10 characters." })
+  message: z
+    .string()
+    .min(10, { message: "Message must be at least 10 characters." }),
 });
 
 const Contact: React.FC = () => {
   const [terminalOutput, setTerminalOutput] = useState<string[]>([
-    'initializing_contact_protocol...',
-    'mudassir@portfolio:~$ connect',
-    'ESTABLISH CONNECTION:',
-    'Email: zainskhan587@gmail.com',
-    'GitHub: github.com/mudassiralladatkhan',
-    'LinkedIn: linkedin.com/in/mudassir-alladatkhan-113b12313',
-    'Waiting for input...'
+    "initializing_contact_protocol...",
+    "mudassir@portfolio:~$ connect",
+    "ESTABLISH CONNECTION:",
+    "Email: zainskhan587@gmail.com",
+    "GitHub: github.com/mudassiralladatkhan",
+    "LinkedIn: linkedin.com/in/mudassir-alladatkhan-113b12313",
+    "Waiting for input...",
   ]);
   const [isSubmitted, setIsSubmitted] = useState(false);
-  
+
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
       name: "",
       email: "",
-      message: ""
-    }
+      message: "",
+    },
   });
 
   const onSubmit = async (values: z.infer<typeof formSchema>) => {
     // Simulate terminal log
-    setTerminalOutput(prev => [...prev, `> sending_message_from: ${values.name}`, 'connecting_to_smtp_relay...', 'encrypting_payload...']);
-    
+    setTerminalOutput((prev) => [
+      ...prev,
+      `> sending_message_from: ${values.name}`,
+      "connecting_to_smtp_relay...",
+      "encrypting_payload...",
+    ]);
+
     // Simulate API call
-    await new Promise(resolve => setTimeout(resolve, 2000));
-    
-    setTerminalOutput(prev => [...prev, 'status: 200 OK', 'MESSAGE_SENT_SUCCESSFULLY.']);
-    
+    await new Promise((resolve) => setTimeout(resolve, 2000));
+
+    setTerminalOutput((prev) => [
+      ...prev,
+      "status: 200 OK",
+      "MESSAGE_SENT_SUCCESSFULLY.",
+    ]);
+
     // Particle explosion
     confetti({
       particleCount: 150,
       spread: 70,
       origin: { y: 0.6 },
-      colors: ['#00F0FF', '#39FF14', '#FF6B35', '#9D4EDD']
+      colors: ["#00F0FF", "#39FF14", "#FF6B35", "#9D4EDD"],
     });
 
     setIsSubmitted(true);
@@ -59,17 +87,37 @@ const Contact: React.FC = () => {
   };
 
   const socialLinks = [
-    { icon: <Github size={24} />, url: 'https://github.com/mudassiralladatkhan', color: '#00F0FF', label: 'GitHub' },
-    { icon: <Linkedin size={24} />, url: 'https://www.linkedin.com/in/mudassir-alladatkhan-113b12313', color: '#0077B5', label: 'LinkedIn' },
-    { icon: <Mail size={24} />, url: 'mailto:zainskhan587@gmail.com', color: '#FF6B35', label: 'Email' },
-    { icon: <Instagram size={24} />, url: 'https://www.instagram.com/mudassir__.017', color: '#E4405F', label: 'Instagram' }
+    {
+      icon: <Github size={24} />,
+      url: "https://github.com/mudassiralladatkhan",
+      color: "#00F0FF",
+      label: "GitHub",
+    },
+    {
+      icon: <Linkedin size={24} />,
+      url: "https://www.linkedin.com/in/mudassir-alladatkhan-113b12313",
+      color: "#0077B5",
+      label: "LinkedIn",
+    },
+    {
+      icon: <Mail size={24} />,
+      url: "mailto:zainskhan587@gmail.com",
+      color: "#FF6B35",
+      label: "Email",
+    },
+    {
+      icon: <Instagram size={24} />,
+      url: "https://www.instagram.com/mudassir__.017",
+      color: "#E4405F",
+      label: "Instagram",
+    },
   ];
 
   return (
     <div className="relative py-24 bg-background">
       {/* Background Cyber-Constellation */}
       <div className="absolute inset-0 cyber-grid opacity-10 pointer-events-none" />
-      
+
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -99,21 +147,35 @@ const Contact: React.FC = () => {
                 <div className="w-3 h-3 rounded-full bg-red-500/50" />
                 <div className="w-3 h-3 rounded-full bg-yellow-500/50" />
                 <div className="w-3 h-3 rounded-full bg-green-500/50" />
-                <span className="ml-4 text-[10px] text-muted-foreground uppercase tracking-widest">v1.0.0@contact_protocol</span>
+                <span className="ml-4 text-[10px] text-muted-foreground uppercase tracking-widest">
+                  v1.0.0@contact_protocol
+                </span>
               </div>
-              
+
               <div className="mt-8 space-y-2">
                 {terminalOutput.map((line, i) => (
                   <div key={i} className="flex gap-2">
-                    <span className="text-muted-foreground select-none">[{i + 1}]</span>
-                    <span className={line.startsWith('>') ? 'text-secondary' : line.includes('SUCCESSFULLY') ? 'text-secondary font-bold' : ''}>
+                    <span className="text-muted-foreground select-none">
+                      [{i + 1}]
+                    </span>
+                    <span
+                      className={
+                        line.startsWith(">")
+                          ? "text-secondary"
+                          : line.includes("SUCCESSFULLY")
+                            ? "text-secondary font-bold"
+                            : ""
+                      }
+                    >
                       {line}
                     </span>
                   </div>
                 ))}
                 {!isSubmitted && (
                   <div className="flex gap-2 animate-pulse">
-                    <span className="text-muted-foreground select-none">[{terminalOutput.length + 1}]</span>
+                    <span className="text-muted-foreground select-none">
+                      [{terminalOutput.length + 1}]
+                    </span>
                     <span className="text-primary tracking-tighter">_</span>
                   </div>
                 )}
@@ -135,7 +197,7 @@ const Contact: React.FC = () => {
                     aria-label={social.label}
                     whileHover={{ scale: 1.2, rotate: 12 }}
                     className="text-muted-foreground hover:text-primary transition-colors cursor-pointer"
-                    style={{ '--hover-color': social.color } as any}
+                    style={{ "--hover-color": social.color } as any}
                   >
                     {social.icon}
                   </motion.a>
@@ -156,17 +218,22 @@ const Contact: React.FC = () => {
             className="flex flex-col"
           >
             <Form {...form}>
-              <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+              <form
+                onSubmit={form.handleSubmit(onSubmit)}
+                className="space-y-6"
+              >
                 <FormField
                   control={form.control}
                   name="name"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-xs font-jetbrains uppercase tracking-widest text-muted-foreground">Name: &gt; Enter your name: _</FormLabel>
+                      <FormLabel className="text-xs font-jetbrains uppercase tracking-widest text-muted-foreground">
+                        Name: &gt; Enter your name: _
+                      </FormLabel>
                       <FormControl>
-                        <Input 
-                          placeholder="MUDASSIR" 
-                          {...field} 
+                        <Input
+                          placeholder="MUDASSIR"
+                          {...field}
                           className="bg-muted/10 border-white/5 focus-visible:ring-accent focus-visible:border-accent text-lg py-6 font-orbitron"
                         />
                       </FormControl>
@@ -179,11 +246,13 @@ const Contact: React.FC = () => {
                   name="email"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-xs font-jetbrains uppercase tracking-widest text-muted-foreground">Email: &gt; Enter your email: _</FormLabel>
+                      <FormLabel className="text-xs font-jetbrains uppercase tracking-widest text-muted-foreground">
+                        Email: &gt; Enter your email: _
+                      </FormLabel>
                       <FormControl>
-                        <Input 
-                          placeholder="mudassir@domain.com" 
-                          {...field} 
+                        <Input
+                          placeholder="mudassir@domain.com"
+                          {...field}
                           className="bg-muted/10 border-white/5 focus-visible:ring-accent focus-visible:border-accent text-lg py-6 font-orbitron"
                         />
                       </FormControl>
@@ -196,11 +265,13 @@ const Contact: React.FC = () => {
                   name="message"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-xs font-jetbrains uppercase tracking-widest text-muted-foreground">Message: &gt; Enter your message: _</FormLabel>
+                      <FormLabel className="text-xs font-jetbrains uppercase tracking-widest text-muted-foreground">
+                        Message: &gt; Enter your message: _
+                      </FormLabel>
                       <FormControl>
-                        <Textarea 
-                          placeholder="Let's build something futuristic..." 
-                          {...field} 
+                        <Textarea
+                          placeholder="Let's build something futuristic..."
+                          {...field}
                           className="bg-muted/10 border-white/5 focus-visible:ring-accent focus-visible:border-accent text-lg min-h-[150px] font-orbitron"
                         />
                       </FormControl>
@@ -208,25 +279,32 @@ const Contact: React.FC = () => {
                     </FormItem>
                   )}
                 />
-                <Button 
-                  type="submit" 
+                <Button
+                  type="submit"
                   disabled={isSubmitted}
                   className="w-full bg-accent hover:bg-accent/80 text-white font-bold h-14 text-lg font-orbitron tracking-widest glow-orange transition-all active:scale-95 group"
                 >
                   <span className="flex items-center gap-2">
-                    {isSubmitted ? 'MESSAGE_SENT' : 'SEND_MESSAGE'} 
-                    {!isSubmitted && <Send size={20} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />}
+                    {isSubmitted ? "MESSAGE_SENT" : "SEND_MESSAGE"}
+                    {!isSubmitted && (
+                      <Send
+                        size={20}
+                        className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
+                      />
+                    )}
                   </span>
                 </Button>
               </form>
             </Form>
-            
+
             <div className="mt-8 flex items-center justify-between text-[10px] font-jetbrains text-muted-foreground uppercase tracking-widest p-4 border border-white/5 rounded-lg bg-muted/5">
               <div className="flex items-center gap-2">
-                <Shield size={12} className="text-secondary" /> Secure Connection Established
+                <Shield size={12} className="text-secondary" /> Secure
+                Connection Established
               </div>
               <div className="flex items-center gap-2">
-                <MessageSquare size={12} className="text-primary" /> Multi-modal Input Supported
+                <MessageSquare size={12} className="text-primary" /> Multi-modal
+                Input Supported
               </div>
             </div>
           </motion.div>

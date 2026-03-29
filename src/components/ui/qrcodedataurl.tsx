@@ -1,21 +1,21 @@
 /**
  * QR Code Generator Component
- * 
+ *
  * React wrapper component based on QRCode.js that can convert any text to QR code image
- * 
+ *
  * Usage example:
  * import QRCodeDataUrl from './components/qrcodedataurl'
- * 
+ *
  * function App() {
  *   return <QRCodeDataUrl text="https://example.com" /> // Replace with valid URL
  * }
  */
 
-import React, { useEffect, useState } from 'react';
-import QRCode from 'qrcode';
+import React, { useEffect, useState } from "react";
+import QRCode from "qrcode";
 
 interface QRCodeDataUrlProps {
-  /** 
+  /**
    * Text content to be encoded as QR code
    * Can be URL, text, contact information, etc.
    * Example: "https://example.com" or "CONTACT:1234567890"
@@ -35,7 +35,7 @@ interface QRCodeDataUrlProps {
   color?: string;
 
   /**
-   * QR code background color (valid CSS color value) 
+   * QR code background color (valid CSS color value)
    * @default "#ffffff" (white)
    */
   backgroundColor?: string;
@@ -53,11 +53,11 @@ interface QRCodeDataUrlProps {
 const QRCodeDataUrl: React.FC<QRCodeDataUrlProps> = ({
   text,
   width = 128,
-  color = '#000000',
-  backgroundColor = '#ffffff',
-  className = '',
+  color = "#000000",
+  backgroundColor = "#ffffff",
+  className = "",
 }) => {
-  const [dataUrl, setDataUrl] = useState<string>('');
+  const [dataUrl, setDataUrl] = useState<string>("");
 
   useEffect(() => {
     const generateQR = async () => {
@@ -71,7 +71,7 @@ const QRCodeDataUrl: React.FC<QRCodeDataUrlProps> = ({
         });
         setDataUrl(url);
       } catch (err) {
-        console.error('Failed to generate QR code:', err);
+        console.error("Failed to generate QR code:", err);
       }
     };
 

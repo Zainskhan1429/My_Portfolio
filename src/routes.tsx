@@ -1,5 +1,5 @@
-import Portfolio from './pages/Portfolio';
-import type { ReactNode } from 'react';
+import Portfolio from "./pages/Portfolio";
+import type { ReactNode } from "react";
 
 interface RouteConfig {
   name: string;
@@ -10,10 +10,10 @@ interface RouteConfig {
 
 const routes: RouteConfig[] = [
   {
-    name: 'Portfolio',
-    path: '/',
-    element: <Portfolio />
-  }
+    name: "Portfolio",
+    path: "/",
+    element: <Portfolio />,
+  },
 ];
 
 export default routes;

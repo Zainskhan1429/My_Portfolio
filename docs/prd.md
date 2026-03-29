@@ -53,6 +53,7 @@ Single-Page Application (SPA)
 ### 3.3 Navigation
 
 **Desktop:**
+
 - Fixed header with glassmorphism background
 - Left: Name/logo — Mudassir Alladatkhan (links to top)
 - Right nav links: About | Projects | Skills | Certifications | Experience | Contact
@@ -62,6 +63,7 @@ Single-Page Application (SPA)
 - Side dot indicators showing current section
 
 **Mobile:**
+
 - Hamburger icon (animates to X on open)
 - Full-screen overlay menu with large nav links, social icons, and Resume Download button
 - Backdrop blur effect on overlay
@@ -71,6 +73,7 @@ Single-Page Application (SPA)
 ### 3.4 Section 1 — Hero
 
 **Visual Elements:**
+
 - Large 3D rotating wireframe cube (center) with MUDASSIR ALLADATKHAN text on cube faces
 - Particle system forming role text with typewriter + glitch transition cycling through:
   - Full-Stack Developer
@@ -95,6 +98,7 @@ Single-Page Application (SPA)
 Building AI agents, full-stack applications, and algorithmic trading systems. Certified in AWS, Azure, React, and Prompt Engineering for LLMs.
 
 **Stats Bar (animated odometer counters):**
+
 - 31 GitHub Repos
 - 20 Certifications
 - 5th Sem AIML
@@ -102,6 +106,7 @@ Building AI agents, full-stack applications, and algorithmic trading systems. Ce
 - 300+ Event Participants
 
 **CTA Buttons (3D extrusion on hover, ripple on click):**
+
 - View Projects (electric blue, primary)
 - Download Resume (toxic green, secondary) — links to resume PDF
 - Contact Me (warning orange, tertiary) — smooth scrolls to Contact section
@@ -111,6 +116,7 @@ Building AI agents, full-stack applications, and algorithmic trading systems. Ce
 ### 3.5 Section 2 — About
 
 **3D Card Flip Component:**
+
 - Front: Professional photo placeholder with holographic border effect
 - Back: Bio text with neon accents and glitch hover effects
 
@@ -118,6 +124,7 @@ Building AI agents, full-stack applications, and algorithmic trading systems. Ce
 AIML undergraduate at VSM's Somashekhar R. Kothiwale Institute of Technology (5th Semester), building at the intersection of AI, security, and quantitative finance. Student Coordinator at Vikram Sarabhai Tech Club. Organized HACKAURA 2026, a 24-hour national-level hackathon with 83+ teams and 300+ participants across 24 institutions. Specializing in agentic AI systems (LangChain, LangGraph, CrewAI, AutoGen), algorithmic trading EAs in MQL5, and cybersecurity solutions. Turning code into measurable impact.
 
 **Skills Visualization — Planetary Orbital System:**
+
 - 3D floating orbs/badges orbiting in circular paths
 - Tech stack icons with 3D depth, hover-rotate on mouse proximity
 - Orbital ring categories:
@@ -130,6 +137,7 @@ AIML undergraduate at VSM's Somashekhar R. Kothiwale Institute of Technology (5t
   - Security: Penetration Testing, AspGoat, Web Security
 
 **Animated Stats Counters:**
+
 - 31 Repositories
 - 20 Certifications
 - 24 Institutions Reached
@@ -141,6 +149,7 @@ AIML undergraduate at VSM's Somashekhar R. Kothiwale Institute of Technology (5t
 ### 3.6 Section 3 — Projects Showcase
 
 **Layout:**
+
 - 3D carousel/slider; each project card exists in 3D space with depth and realistic shadows
 - On scroll: cards fly in from different angles (left, right, top, diagonal) with staggered timing
 - Hover: card tilts in 3D based on mouse position with glowing edges
@@ -148,6 +157,7 @@ AIML undergraduate at VSM's Somashekhar R. Kothiwale Institute of Technology (5t
 - Desktop: 3 columns; Tablet: 2 columns; Mobile: single-column swipe carousel
 
 **Each Project Card Contains:**
+
 - 3D mockup preview (laptop/phone frame)
 - Floating tech stack badges in 3D space
 - Project title with neon glow
@@ -197,6 +207,7 @@ AIML undergraduate at VSM's Somashekhar R. Kothiwale Institute of Technology (5t
    - GitHub: github.com/mudassiralladatkhan/border-surveillance-system
 
 **Category Filters (floating 3D pills):**
+
 - All Projects | Security & Cybersecurity | AI & Machine Learning | Trading & Quantitative | Web Development | Social Impact
 
 **View All on GitHub button:** links to github.com/mudassiralladatkhan
@@ -206,6 +217,7 @@ AIML undergraduate at VSM's Somashekhar R. Kothiwale Institute of Technology (5t
 ### 3.7 Section 4 — Skills Matrix
 
 **Concept:** 3D Grid/Matrix — each skill category as a floating 3D cube/block
+
 - Cubes rotate, scale, and glow on hover
 - Proficiency levels shown as 3D fill bars inside each cube
 - Particles connect related skills with glowing lines
@@ -216,21 +228,27 @@ AIML undergraduate at VSM's Somashekhar R. Kothiwale Institute of Technology (5t
 **Skill Blocks with Proficiency:**
 
 Frontend Development:
+
 - React 95%, TypeScript 90%, Next.js 85%, Tailwind CSS 95%, HTML/CSS 98%, Three.js 80%, JavaScript 95%
 
 Backend Development:
+
 - Node.js 85%, ASP.NET Core 80%, Express 85%, API Development 90%, Database Design 85%
 
 AI & Machine Learning:
+
 - LangChain 85%, LangGraph 80%, CrewAI 75%, AutoGen 75%, TensorFlow 70%, Prompt Engineering 90%, AI Agents 85%
 
 Cloud & DevOps:
+
 - AWS 80%, Azure 75%, Docker 70%, CI/CD 75%
 
 Algorithmic Trading:
+
 - MQL5 90%, MetaTrader 5 95%, Technical Analysis 90%, Risk Management 85%, Backtesting 85%
 
 Cybersecurity:
+
 - Penetration Testing 75%, Web Security 80%, OWASP Top 10 85%, Vulnerability Assessment 80%
 
 ---
@@ -240,6 +258,7 @@ Cybersecurity:
 **Concept:** Achievement Vault — 3D Holographic Credential Museum
 
 **Hero Badges (orbiting section header in 3D):**
+
 - AWS Cloud Practitioner (CLF-C02) — electric blue glow, largest
 - Microsoft Azure for AI and Machine Learning — cyan glow
 - Google Prompt Engineering — multicolor shimmer
@@ -249,37 +268,21 @@ Cybersecurity:
 Each card: holographic trading card aesthetic, front shows issuer logo + icon, hover flips to back showing full course name, date, and Verify on Coursera button.
 
 Cloud & Infrastructure:
+
 1. AWS Cloud Practitioner (CLF-C02) — KodeKloud — Feb 14, 2026 | Verify: coursera.org/verify/QZE6NFLXYMID | Border: Electric Blue
 2. Microsoft Azure for AI and Machine Learning — Microsoft — Feb 11, 2026 | Verify: coursera.org/verify/YPCMCA2U90XM | Border: Cyan
 
-AI & Machine Learning:
-3. Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI — IBM — Feb 12, 2026 | Verify: coursera.org/verify/GTU12BE8F9EH | Border: Blue Striped
-4. Agentic AI with LangChain and LangGraph — IBM — Feb 12, 2026 | Verify: coursera.org/verify/OE3XW0K80667 | Border: Blue Striped
-5. Fundamentals of Building AI Agents — IBM — Feb 12, 2026 | Verify: coursera.org/verify/G4MXYVJZFG0P | Border: Blue Striped
-6. Advanced AI and Machine Learning Techniques and Capstone — Microsoft — Feb 11, 2026 | Verify: coursera.org/verify/AO069AABPH6B | Border: Lime Green
-7. Foundations of AI and Machine Learning — Microsoft — Feb 10, 2026 | Verify: coursera.org/verify/EO8EVKT4KQO8 | Border: Lime Green
-8. Building Intelligent Troubleshooting Agents — Microsoft — Feb 11, 2026 | Verify: coursera.org/verify/2N4IM32E52DM | Border: Lime Green
-9. Start Writing Prompts like a Pro (Prompt Engineering) — Google — Feb 10, 2026 | Verify: coursera.org/verify/TBMYA3T0UQ5C | Border: Multicolor
-10. Use AI as a Creative or Expert Partner — Google — Feb 11, 2026 | Verify: coursera.org/verify/UXIXOTE5VQUR | Border: Multicolor
-11. Speed Up Data Analysis and Presentation Building — Google — Feb 11, 2026 | Verify: coursera.org/verify/JM8DMITLPDPO | Border: Multicolor
-12. Design Prompts for Everyday Work Tasks — Google — Feb 11, 2026 | Verify: coursera.org/verify/TXVWIAEEKNCC | Border: Multicolor
+AI & Machine Learning: 3. Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI — IBM — Feb 12, 2026 | Verify: coursera.org/verify/GTU12BE8F9EH | Border: Blue Striped 4. Agentic AI with LangChain and LangGraph — IBM — Feb 12, 2026 | Verify: coursera.org/verify/OE3XW0K80667 | Border: Blue Striped 5. Fundamentals of Building AI Agents — IBM — Feb 12, 2026 | Verify: coursera.org/verify/G4MXYVJZFG0P | Border: Blue Striped 6. Advanced AI and Machine Learning Techniques and Capstone — Microsoft — Feb 11, 2026 | Verify: coursera.org/verify/AO069AABPH6B | Border: Lime Green 7. Foundations of AI and Machine Learning — Microsoft — Feb 10, 2026 | Verify: coursera.org/verify/EO8EVKT4KQO8 | Border: Lime Green 8. Building Intelligent Troubleshooting Agents — Microsoft — Feb 11, 2026 | Verify: coursera.org/verify/2N4IM32E52DM | Border: Lime Green 9. Start Writing Prompts like a Pro (Prompt Engineering) — Google — Feb 10, 2026 | Verify: coursera.org/verify/TBMYA3T0UQ5C | Border: Multicolor 10. Use AI as a Creative or Expert Partner — Google — Feb 11, 2026 | Verify: coursera.org/verify/UXIXOTE5VQUR | Border: Multicolor 11. Speed Up Data Analysis and Presentation Building — Google — Feb 11, 2026 | Verify: coursera.org/verify/JM8DMITLPDPO | Border: Multicolor 12. Design Prompts for Everyday Work Tasks — Google — Feb 11, 2026 | Verify: coursera.org/verify/TXVWIAEEKNCC | Border: Multicolor
 
-Frontend Development — Meta:
-13. React Basics — Meta — Feb 14, 2026 | Verify: coursera.org/verify/E1II8PYBG9I5 | Border: Meta Blue Gradient
-14. HTML and CSS in depth — Meta — Feb 13, 2026 | Verify: coursera.org/verify/6D6C8BNPMFX7 | Border: Meta Blue Gradient
-15. Programming with JavaScript — Meta — Feb 12, 2026 | Verify: coursera.org/verify/3DDTKGG70Y2U | Border: Meta Blue Gradient
-16. Introduction to Front-End Development — Meta — Feb 12, 2026 | Verify: coursera.org/verify/VFTTY9OP68JU | Border: Meta Blue Gradient
-17. Version Control — Meta — Feb 13, 2026 | Verify: coursera.org/verify/MUR6VOF81EXX | Border: Meta Blue Gradient
+Frontend Development — Meta: 13. React Basics — Meta — Feb 14, 2026 | Verify: coursera.org/verify/E1II8PYBG9I5 | Border: Meta Blue Gradient 14. HTML and CSS in depth — Meta — Feb 13, 2026 | Verify: coursera.org/verify/6D6C8BNPMFX7 | Border: Meta Blue Gradient 15. Programming with JavaScript — Meta — Feb 12, 2026 | Verify: coursera.org/verify/3DDTKGG70Y2U | Border: Meta Blue Gradient 16. Introduction to Front-End Development — Meta — Feb 12, 2026 | Verify: coursera.org/verify/VFTTY9OP68JU | Border: Meta Blue Gradient 17. Version Control — Meta — Feb 13, 2026 | Verify: coursera.org/verify/MUR6VOF81EXX | Border: Meta Blue Gradient
 
-Core CS Fundamentals — Amazon:
-18. Data Structures and Algorithms — Amazon — Feb 15, 2026 | Verify: coursera.org/verify/T527BB2AP2IP | Border: Amazon Orange
-19. Programming with Java — Amazon — Feb 14, 2026 | Verify: coursera.org/verify/STUFZ0IW0DNC | Border: Amazon Orange
-20. Introduction to Software Development — Amazon — Feb 14, 2026 | Verify: coursera.org/verify/3XX8P4BPO1GY | Border: Amazon Orange
+Core CS Fundamentals — Amazon: 18. Data Structures and Algorithms — Amazon — Feb 15, 2026 | Verify: coursera.org/verify/T527BB2AP2IP | Border: Amazon Orange 19. Programming with Java — Amazon — Feb 14, 2026 | Verify: coursera.org/verify/STUFZ0IW0DNC | Border: Amazon Orange 20. Introduction to Software Development — Amazon — Feb 14, 2026 | Verify: coursera.org/verify/3XX8P4BPO1GY | Border: Amazon Orange
 
 **Category Filters (floating 3D tabs with glitch effect):**
 All Certifications (20) | Cloud & Infrastructure (2) | AI & Machine Learning (12) | Frontend Development (5) | Core CS Fundamentals (3)
 
 **Stats Display:**
+
 - 20 VERIFIED CERTIFICATIONS
 - Earned in 5 Days (Feb 10–15, 2026)
 - From: Meta | Google | IBM | Microsoft | Amazon | AWS | KodeKloud
@@ -291,11 +294,13 @@ Certified in Prompt Engineering, Agentic AI Systems, Cloud Infrastructure (AWS/A
 Google Prompt Engineering + IBM Agentic AI + AWS Cloud = Rare Combination for 2026
 
 **Search & Sort:**
+
 - Terminal-style search bar with typewriter placeholder: Search certifications...
 - Sort by: Date | Provider | Category
 - Download All Credentials button
 
 **Visual Effects:**
+
 - Provider-specific neon glow per card
 - Parallax depth: front row closer, back rows fade with fog
 - On scroll: certificates fly in from different angles with staggered animation
@@ -308,6 +313,7 @@ Google Prompt Engineering + IBM Agentic AI + AWS Cloud = Rare Combination for 20
 ### 3.9 Section 6 — Experience Timeline
 
 **Concept:** 3D Helical Timeline Spiraling Down
+
 - Timeline events on a 3D spiral/helix path
 - Camera follows spiral on scroll (smooth parallax)
 - Each node is a glowing orb in 3D space
@@ -353,6 +359,7 @@ Google Prompt Engineering + IBM Agentic AI + AWS Cloud = Rare Combination for 20
 **Concept:** 3D Terminal Interface
 
 **Terminal Display (typewriter animation):**
+
 ```
 initializing_contact_protocol...
 mudassir@portfolio:~$ connect
@@ -364,13 +371,15 @@ LinkedIn: [LinkedIn URL placeholder]
 ```
 
 **Contact Form (terminal-style inputs):**
-- Name: > Enter your name: _
-- Email: > Enter your email: _
-- Message: > Enter your message: _
+
+- Name: > Enter your name: \_
+- Email: > Enter your email: \_
+- Message: > Enter your message: \_
 - Submit button: > [SEND_MESSAGE]
   - On click: particle explosion, terminal output — Message sent successfully, glitch transition
 
 **Social Links (3D floating rotating icons):**
+
 - GitHub — github.com/mudassiralladatkhan (electric blue glow)
 - LinkedIn — [LinkedIn URL placeholder] (professional blue)
 - Email — zainskhan587@gmail.com (warning orange)
@@ -396,6 +405,7 @@ LinkedIn: [LinkedIn URL placeholder]
 ## 4. Business Rules & Logic
 
 ### 4.1 Color System
+
 - Base background: #0a0a0f
 - Electric Blue (primary): #00F0FF
 - Toxic Green (secondary): #39FF14
@@ -404,11 +414,13 @@ LinkedIn: [LinkedIn URL placeholder]
 - Each section and skill category maps to a designated accent color as specified per section
 
 ### 4.2 Typography
+
 - Display/Headers: Orbitron or Rajdhani
 - Code/Monospace: JetBrains Mono or Fira Code
 - Body: Inter or Space Grotesk
 
 ### 4.3 Scroll & Animation Rules
+
 - Smooth parallax: background layers move slowest, foreground fastest
 - Elements animate in when 30% visible in viewport (Intersection Observer)
 - Stagger delay for grouped elements: 0.1s between items
@@ -422,6 +434,7 @@ LinkedIn: [LinkedIn URL placeholder]
 - Scroll progress indicator: 3D orbital path glowing and pulsing, snaps to section markers
 
 ### 4.4 3D Rendering Performance Rules
+
 - Desktop: up to 2000 particles, full 3D effects, mouse parallax enabled
 - Tablet: ~50% particle count, simplified 3D effects, touch-optimized
 - Mobile: ~30% particle count, heavy 3D effects disabled (2D fallback), single-column layout
@@ -431,27 +444,32 @@ LinkedIn: [LinkedIn URL placeholder]
 - GPU-accelerated CSS transforms; RequestAnimationFrame for 60fps; debounced scroll handlers
 
 ### 4.5 Contact Form Behavior
+
 - All three fields (name, email, message) are required
 - On successful submit: particle explosion animation + terminal success message
 - Email field validated for correct format before submission
 
 ### 4.6 Certifications
+
 - Each certificate card links to its Coursera verification URL on click
 - Search filters certificates by name in real time
 - Sort options reorder the grid by date, provider, or category
 - Download All Credentials button triggers a PDF compilation download
 
 ### 4.7 Konami Code Easter Egg
+
 - Input sequence: Up Up Down Down Left Right Left Right B A
 - Trigger: full Matrix rain effect covers screen
 - Message: SYSTEM OVERRIDE: DEVELOPER MODE ACTIVATED
 - Reveals hidden humorous stats panel
 
 ### 4.8 Console Easter Egg
+
 - ASCII art of name/logo printed in browser console on load
 - Console message: Hey there! Checking the code? Let's connect!
 
 ### 4.9 Accessibility Rules
+
 - Detect prefers-reduced-motion; disable animations if set; provide in-page toggle: Disable Animations
 - All interactive 3D elements have ARIA labels
 - Semantic HTML: header, nav, main, section, footer
@@ -466,18 +484,18 @@ LinkedIn: [LinkedIn URL placeholder]
 
 ## 5. Boundary & Edge Cases
 
-| Scenario | Handling |
-|---|---|
-| Resume PDF link not yet set | Download Resume button shows disabled state with tooltip: Coming soon |
-| LinkedIn / Instagram URL not provided | Social icons render but are visually dimmed with tooltip: Link coming soon |
-| Project GitHub link marked [if public] or [repo-name] | View Code button hidden or shows placeholder state |
-| Project demo link not available | View Demo button hidden for that project card |
-| Contact form submission fails (network error) | Terminal outputs: ERROR: Message failed to send. Please retry. |
-| User has prefers-reduced-motion enabled | All scroll animations, 3D rotations, and particle effects disabled; clean static layout shown |
-| Mobile device detected | Heavy 3D effects replaced with 2D CSS fallback; particle count reduced to 30% |
-| WebGL not supported by browser | Graceful fallback to static 2D layout with CSS animations only |
-| Konami code partially entered then abandoned | Sequence resets after 3 seconds of inactivity |
-| Certificate search returns no results | Terminal-style message: No certifications found. Try a different query. |
+| Scenario                                              | Handling                                                                                      |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| Resume PDF link not yet set                           | Download Resume button shows disabled state with tooltip: Coming soon                         |
+| LinkedIn / Instagram URL not provided                 | Social icons render but are visually dimmed with tooltip: Link coming soon                    |
+| Project GitHub link marked [if public] or [repo-name] | View Code button hidden or shows placeholder state                                            |
+| Project demo link not available                       | View Demo button hidden for that project card                                                 |
+| Contact form submission fails (network error)         | Terminal outputs: ERROR: Message failed to send. Please retry.                                |
+| User has prefers-reduced-motion enabled               | All scroll animations, 3D rotations, and particle effects disabled; clean static layout shown |
+| Mobile device detected                                | Heavy 3D effects replaced with 2D CSS fallback; particle count reduced to 30%                 |
+| WebGL not supported by browser                        | Graceful fallback to static 2D layout with CSS animations only                                |
+| Konami code partially entered then abandoned          | Sequence resets after 3 seconds of inactivity                                                 |
+| Certificate search returns no results                 | Terminal-style message: No certifications found. Try a different query.                       |
 
 ---
 

@@ -7,13 +7,13 @@ rule:
   all:
     - has:
         kind: identifier
-        regex: '^SelectItem$'
+        regex: "^SelectItem$"
     - has:
         kind: jsx_attribute
         all:
           - has:
               kind: property_identifier
-              regex: '^value$'
+              regex: "^value$"
           - any:
               - has:
                   kind: string

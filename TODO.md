@@ -1,6 +1,7 @@
 # Task: Build Mudassir Alladatkhan's Digital Depth Portfolio
 
 ## Plan
+
 - [x] Initialize project configuration
   - [x] Configure Tailwind colors and fonts
   - [x] Setup index.css with design tokens
@@ -28,6 +29,7 @@
   - [x] Linting and verification
 
 ## Notes
+
 - Theme: Futuristic Brutalism/Cyberpunk
 - Tech: React, Three.js, Framer Motion, GSAP
 - Colors: Electric Blue, Toxic Green, Warning Orange, Deep Purple

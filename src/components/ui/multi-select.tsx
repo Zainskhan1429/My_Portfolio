@@ -82,7 +82,7 @@ const MultiSelect: React.FC<MultiSelectProps> = ({
   };
 
   const selectedValuesText = selectedOptions.map(
-    (value) => options.find((option) => option.value === value)?.label || ""
+    (value) => options.find((option) => option.value === value)?.label || "",
   );
 
   return (

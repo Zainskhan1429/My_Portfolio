@@ -1,6 +1,6 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { Progress } from '@/components/ui/progress';
+import React from "react";
+import { motion } from "framer-motion";
+import { Progress } from "@/components/ui/progress";
 
 interface Skill {
   name: string;
@@ -16,75 +16,75 @@ interface SkillCategory {
 
 const skillCategories: SkillCategory[] = [
   {
-    title: 'Frontend Development',
-    accent: '#00F0FF',
-    description: 'Building immersive user experiences with modern frameworks.',
+    title: "Frontend Development",
+    accent: "#00F0FF",
+    description: "Building immersive user experiences with modern frameworks.",
     skills: [
-      { name: 'React', level: 95 },
-      { name: 'TypeScript', level: 90 },
-      { name: 'Next.js', level: 85 },
-      { name: 'Tailwind CSS', level: 95 },
-      { name: 'Three.js', level: 80 }
-    ]
+      { name: "React", level: 95 },
+      { name: "TypeScript", level: 90 },
+      { name: "Next.js", level: 85 },
+      { name: "Tailwind CSS", level: 95 },
+      { name: "Three.js", level: 80 },
+    ],
   },
   {
-    title: 'Backend Development',
-    accent: '#39FF14',
-    description: 'Scalable server-side logic and database architecture.',
+    title: "Backend Development",
+    accent: "#39FF14",
+    description: "Scalable server-side logic and database architecture.",
     skills: [
-      { name: 'Node.js', level: 85 },
-      { name: 'ASP.NET Core', level: 80 },
-      { name: 'Express', level: 85 },
-      { name: 'Database Design', level: 85 },
-      { name: 'REST APIs', level: 90 }
-    ]
+      { name: "Node.js", level: 85 },
+      { name: "ASP.NET Core", level: 80 },
+      { name: "Express", level: 85 },
+      { name: "Database Design", level: 85 },
+      { name: "REST APIs", level: 90 },
+    ],
   },
   {
-    title: 'AI & Machine Learning',
-    accent: '#FF6B35',
-    description: 'Agentic AI systems and LLM prompt engineering.',
+    title: "AI & Machine Learning",
+    accent: "#FF6B35",
+    description: "Agentic AI systems and LLM prompt engineering.",
     skills: [
-      { name: 'LangChain', level: 85 },
-      { name: 'LangGraph', level: 80 },
-      { name: 'CrewAI', level: 75 },
-      { name: 'TensorFlow', level: 70 },
-      { name: 'Prompt Eng', level: 90 }
-    ]
+      { name: "LangChain", level: 85 },
+      { name: "LangGraph", level: 80 },
+      { name: "CrewAI", level: 75 },
+      { name: "TensorFlow", level: 70 },
+      { name: "Prompt Eng", level: 90 },
+    ],
   },
   {
-    title: 'Trading & Quant',
-    accent: '#9D4EDD',
-    description: 'Algorithmic trading and financial market analysis.',
+    title: "Trading & Quant",
+    accent: "#9D4EDD",
+    description: "Algorithmic trading and financial market analysis.",
     skills: [
-      { name: 'MQL5', level: 90 },
-      { name: 'MetaTrader 5', level: 95 },
-      { name: 'Risk Management', level: 85 },
-      { name: 'Backtesting', level: 85 },
-      { name: 'Quant Analysis', level: 90 }
-    ]
+      { name: "MQL5", level: 90 },
+      { name: "MetaTrader 5", level: 95 },
+      { name: "Risk Management", level: 85 },
+      { name: "Backtesting", level: 85 },
+      { name: "Quant Analysis", level: 90 },
+    ],
   },
   {
-    title: 'Cybersecurity',
-    accent: '#FF6B35',
-    description: 'Defensive and offensive security implementation.',
+    title: "Cybersecurity",
+    accent: "#FF6B35",
+    description: "Defensive and offensive security implementation.",
     skills: [
-      { name: 'Pentesting', level: 75 },
-      { name: 'Web Security', level: 80 },
-      { name: 'OWASP Top 10', level: 85 },
-      { name: 'Vuln Assessment', level: 80 }
-    ]
+      { name: "Pentesting", level: 75 },
+      { name: "Web Security", level: 80 },
+      { name: "OWASP Top 10", level: 85 },
+      { name: "Vuln Assessment", level: 80 },
+    ],
   },
   {
-    title: 'Cloud & DevOps',
-    accent: '#00F0FF',
-    description: 'Infrastructure and continuous delivery systems.',
+    title: "Cloud & DevOps",
+    accent: "#00F0FF",
+    description: "Infrastructure and continuous delivery systems.",
     skills: [
-      { name: 'AWS', level: 80 },
-      { name: 'Azure', level: 75 },
-      { name: 'Docker', level: 70 },
-      { name: 'CI/CD', level: 75 }
-    ]
-  }
+      { name: "AWS", level: 80 },
+      { name: "Azure", level: 75 },
+      { name: "Docker", level: 70 },
+      { name: "CI/CD", level: 75 },
+    ],
+  },
 ];
 
 const SkillBlock: React.FC<{ category: SkillCategory }> = ({ category }) => {
@@ -94,7 +94,7 @@ const SkillBlock: React.FC<{ category: SkillCategory }> = ({ category }) => {
       className="group relative h-full flex flex-col p-8 rounded-2xl bg-muted/20 border border-white/5 overflow-hidden"
     >
       {/* 3D Cube Perspective Background */}
-      <div 
+      <div
         className="absolute -top-10 -right-10 w-40 h-40 opacity-10 group-hover:opacity-30 group-hover:scale-125 transition-all duration-700 pointer-events-none"
         style={{ color: category.accent }}
       >
@@ -108,7 +108,7 @@ const SkillBlock: React.FC<{ category: SkillCategory }> = ({ category }) => {
         </div>
       </div>
 
-      <h3 
+      <h3
         className="text-2xl font-bold font-orbitron mb-2 tracking-tighter"
         style={{ color: category.accent }}
       >
@@ -132,7 +132,10 @@ const SkillBlock: React.FC<{ category: SkillCategory }> = ({ category }) => {
                 transition={{ duration: 1, ease: "easeOut" }}
                 viewport={{ once: true }}
                 className="h-full rounded-full"
-                style={{ backgroundColor: category.accent, boxShadow: `0 0 10px ${category.accent}66` }}
+                style={{
+                  backgroundColor: category.accent,
+                  boxShadow: `0 0 10px ${category.accent}66`,
+                }}
               />
             </div>
           </div>
@@ -192,7 +195,8 @@ const Skills: React.FC = () => {
           </h2>
           <div className="w-24 h-1 bg-accent mx-auto mb-8" />
           <p className="text-muted-foreground max-w-2xl mx-auto font-rajdhani">
-            A comprehensive mapping of my technical proficiency across different domains of technology and development.
+            A comprehensive mapping of my technical proficiency across different
+            domains of technology and development.
           </p>
         </motion.div>
 

@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import React, { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 
 interface LoadingScreenProps {
   onComplete: () => void;
@@ -7,7 +7,7 @@ interface LoadingScreenProps {
 
 const LoadingScreen: React.FC<LoadingScreenProps> = ({ onComplete }) => {
   const [progress, setProgress] = useState(0);
-  const [text, setText] = useState('INITIALIZING PORTFOLIO...');
+  const [text, setText] = useState("INITIALIZING PORTFOLIO...");
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -22,13 +22,13 @@ const LoadingScreen: React.FC<LoadingScreenProps> = ({ onComplete }) => {
     }, 150);
 
     const texts = [
-      'INITIALIZING PORTFOLIO...',
-      'LOADING 3D ASSETS...',
-      'CALIBRATING HOLOGRAPHIC UI...',
-      'ESTABLISHING CONNECTION...',
-      'SYSTEMS CHECK: OK'
+      "INITIALIZING PORTFOLIO...",
+      "LOADING 3D ASSETS...",
+      "CALIBRATING HOLOGRAPHIC UI...",
+      "ESTABLISHING CONNECTION...",
+      "SYSTEMS CHECK: OK",
     ];
-    
+
     let textIdx = 0;
     const textInterval = setInterval(() => {
       textIdx = (textIdx + 1) % texts.length;

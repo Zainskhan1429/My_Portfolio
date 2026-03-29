@@ -1,15 +1,26 @@
-import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import React, { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 
 const KonamiCode: React.FC = () => {
   const [sequence, setSequence] = useState<string[]>([]);
   const [isActive, setIsActive] = useState(false);
 
-  const konami = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
+  const konami = [
+    "ArrowUp",
+    "ArrowUp",
+    "ArrowDown",
+    "ArrowDown",
+    "ArrowLeft",
+    "ArrowRight",
+    "ArrowLeft",
+    "ArrowRight",
+    "b",
+    "a",
+  ];
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      setSequence(prev => {
+      setSequence((prev) => {
         const newSequence = [...prev, e.key].slice(-10);
         if (JSON.stringify(newSequence) === JSON.stringify(konami)) {
           triggerEasterEgg();
@@ -19,8 +30,8 @@ const KonamiCode: React.FC = () => {
       });
     };
 
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
   }, []);
 
   const triggerEasterEgg = () => {
@@ -43,11 +54,11 @@ const KonamiCode: React.FC = () => {
               <motion.div
                 key={i}
                 initial={{ y: -100, opacity: 0 }}
-                animate={{ y: '100vh', opacity: [0, 1, 0] }}
+                animate={{ y: "100vh", opacity: [0, 1, 0] }}
                 transition={{
                   duration: 2 + Math.random() * 3,
                   repeat: Infinity,
-                  delay: Math.random() * 2
+                  delay: Math.random() * 2,
                 }}
                 className="text-primary font-jetbrains text-xs whitespace-nowrap overflow-hidden"
               >

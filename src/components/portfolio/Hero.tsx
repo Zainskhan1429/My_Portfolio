@@ -1,49 +1,62 @@
-import React, { useState, useEffect, Suspense, useRef } from 'react';
-import { motion, useInView } from 'framer-motion';
-import { Canvas } from '@react-three/fiber';
-import HeroScene from '@/components/portfolio/3d/HeroScene';
-import { Button } from '@/components/ui/button';
-import { FileText, Github, Mail, ArrowRight } from 'lucide-react';
+import React, { useState, useEffect, Suspense, useRef } from "react";
+import { motion, useInView } from "framer-motion";
+import { Canvas } from "@react-three/fiber";
+import HeroScene from "@/components/portfolio/3d/HeroScene";
+import { Button } from "@/components/ui/button";
+import { FileText, Github, Mail, ArrowRight } from "lucide-react";
 
-const Counter = ({ value, duration = 2 }: { value: number | string, duration?: number }) => {
+const Counter = ({
+  value,
+  duration = 2,
+}: {
+  value: number | string;
+  duration?: number;
+}) => {
   const [count, setCount] = useState(0);
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true });
-  
+
   useEffect(() => {
     if (!isInView) return;
-    
+
     let start = 0;
-    const end = typeof value === 'number' ? value : parseInt(value);
+    const end = typeof value === "number" ? value : parseInt(value);
     if (start === end) return;
-    
-    let timer = setInterval(() => {
-      start += Math.ceil(end / 50);
-      if (start >= end) {
-        setCount(end);
-        clearInterval(timer);
-      } else {
-        setCount(start);
-      }
-    }, (duration * 1000) / 50);
-    
+
+    let timer = setInterval(
+      () => {
+        start += Math.ceil(end / 50);
+        if (start >= end) {
+          setCount(end);
+          clearInterval(timer);
+        } else {
+          setCount(start);
+        }
+      },
+      (duration * 1000) / 50,
+    );
+
     return () => clearInterval(timer);
   }, [isInView, value, duration]);
 
-  return <span ref={ref}>{typeof value === 'string' && isNaN(parseInt(value)) ? value : count}</span>;
+  return (
+    <span ref={ref}>
+      {typeof value === "string" && isNaN(parseInt(value)) ? value : count}
+    </span>
+  );
 };
 
 const roles = [
-  'Full-Stack Developer',
-  'AI/ML Engineer',
-  'Agentic AI Specialist',
-  'Algorithmic Trader',
-  'Prompt Engineer'
+  "Full-Stack Developer",
+  "AI/ML Engineer",
+  "Agentic AI Specialist",
+  "Algorithmic Trader",
+  "Prompt Engineer",
 ];
 
 const Hero: React.FC = () => {
   const [roleIdx, setRoleIdx] = useState(0);
-  const [displayText, setDisplayText] = useState('');
+  const [displayText, setDisplayText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
 
   useEffect(() => {
@@ -53,14 +66,14 @@ const Hero: React.FC = () => {
     const timeout = setTimeout(() => {
       if (!isDeleting && displayText === currentRole) {
         setTimeout(() => setIsDeleting(true), 1500);
-      } else if (isDeleting && displayText === '') {
+      } else if (isDeleting && displayText === "") {
         setIsDeleting(false);
         setRoleIdx((prev) => (prev + 1) % roles.length);
       } else {
         setDisplayText(
           isDeleting
             ? currentRole.substring(0, displayText.length - 1)
-            : currentRole.substring(0, displayText.length + 1)
+            : currentRole.substring(0, displayText.length + 1),
         );
       }
     }, typeSpeed);
@@ -89,7 +102,8 @@ const Hero: React.FC = () => {
           className="mb-4"
         >
           <h1 className="text-4xl md:text-7xl font-bold tracking-tight mb-2">
-            MUDASSIR <span className="text-primary text-glow-blue">ALLADATKHAN</span>
+            MUDASSIR{" "}
+            <span className="text-primary text-glow-blue">ALLADATKHAN</span>
           </h1>
           <div className="h-8 md:h-12 flex items-center justify-center">
             <span className="text-xl md:text-3xl font-jetbrains text-secondary text-glow-green">
@@ -105,7 +119,9 @@ const Hero: React.FC = () => {
           transition={{ delay: 0.5, duration: 0.8 }}
           className="max-w-2xl mx-auto text-muted-foreground text-lg mb-8"
         >
-          Building AI agents, full-stack applications, and algorithmic trading systems. Certified in AWS, Azure, React, and Prompt Engineering for LLMs.
+          Building AI agents, full-stack applications, and algorithmic trading
+          systems. Certified in AWS, Azure, React, and Prompt Engineering for
+          LLMs.
         </motion.p>
 
         {/* Stats Bar */}
@@ -116,24 +132,44 @@ const Hero: React.FC = () => {
           className="grid grid-cols-2 md:grid-cols-5 gap-4 mb-12 bg-background/40 backdrop-blur-sm border border-white/5 p-4 rounded-xl"
         >
           <div className="flex flex-col items-center">
-            <span className="text-2xl font-bold font-orbitron text-primary"><Counter value={31} /></span>
-            <span className="text-xs uppercase tracking-widest text-muted-foreground">GitHub Repos</span>
+            <span className="text-2xl font-bold font-orbitron text-primary">
+              <Counter value={31} />
+            </span>
+            <span className="text-xs uppercase tracking-widest text-muted-foreground">
+              GitHub Repos
+            </span>
           </div>
           <div className="flex flex-col items-center border-l border-white/10 pl-4 md:pl-0">
-            <span className="text-2xl font-bold font-orbitron text-secondary"><Counter value={20} /></span>
-            <span className="text-xs uppercase tracking-widest text-muted-foreground">Certifications</span>
+            <span className="text-2xl font-bold font-orbitron text-secondary">
+              <Counter value={20} />
+            </span>
+            <span className="text-xs uppercase tracking-widest text-muted-foreground">
+              Certifications
+            </span>
           </div>
           <div className="hidden md:flex flex-col items-center border-l border-white/10">
-            <span className="text-2xl font-bold font-orbitron text-accent">5th</span>
-            <span className="text-xs uppercase tracking-widest text-muted-foreground">Sem AIML</span>
+            <span className="text-2xl font-bold font-orbitron text-accent">
+              5th
+            </span>
+            <span className="text-xs uppercase tracking-widest text-muted-foreground">
+              Sem AIML
+            </span>
           </div>
           <div className="hidden md:flex flex-col items-center border-l border-white/10">
-            <span className="text-2xl font-bold font-orbitron text-deep-purple">1st</span>
-            <span className="text-xs uppercase tracking-widest text-muted-foreground">HACKAURA '26</span>
+            <span className="text-2xl font-bold font-orbitron text-deep-purple">
+              1st
+            </span>
+            <span className="text-xs uppercase tracking-widest text-muted-foreground">
+              HACKAURA '26
+            </span>
           </div>
           <div className="flex flex-col items-center border-l border-white/10 col-span-2 md:col-span-1">
-            <span className="text-2xl font-bold font-orbitron text-white"><Counter value={300} />+</span>
-            <span className="text-xs uppercase tracking-widest text-muted-foreground">Participants</span>
+            <span className="text-2xl font-bold font-orbitron text-white">
+              <Counter value={300} />+
+            </span>
+            <span className="text-xs uppercase tracking-widest text-muted-foreground">
+              Participants
+            </span>
           </div>
         </motion.div>
 
@@ -147,15 +183,20 @@ const Hero: React.FC = () => {
           <Button
             size="lg"
             className="bg-primary hover:bg-primary/80 text-primary-foreground font-bold transition-all duration-300 transform hover:scale-105 active:scale-95 glow-blue group"
-            onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}
+            onClick={() =>
+              document
+                .getElementById("projects")
+                ?.scrollIntoView({ behavior: "smooth" })
+            }
           >
-            View Projects <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
+            View Projects{" "}
+            <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
           </Button>
           <Button
             size="lg"
             variant="outline"
             className="border-secondary text-secondary hover:bg-secondary/10 font-bold transition-all duration-300 transform hover:scale-105 active:scale-95 group"
-            onClick={() => window.open('/resume.pdf', '_blank')}
+            onClick={() => window.open("/resume.pdf", "_blank")}
           >
             <FileText className="mr-2" /> Download Resume
           </Button>
@@ -163,7 +204,11 @@ const Hero: React.FC = () => {
             size="lg"
             variant="outline"
             className="border-accent text-accent hover:bg-accent/10 font-bold transition-all duration-300 transform hover:scale-105 active:scale-95 group"
-            onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+            onClick={() =>
+              document
+                .getElementById("contact")
+                ?.scrollIntoView({ behavior: "smooth" })
+            }
           >
             <Mail className="mr-2" /> Contact Me
           </Button>

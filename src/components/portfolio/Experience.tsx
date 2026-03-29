@@ -1,7 +1,7 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { Calendar, MapPin, Briefcase, Award, Zap } from 'lucide-react';
-import { Badge } from '@/components/ui/badge';
+import React from "react";
+import { motion } from "framer-motion";
+import { Calendar, MapPin, Briefcase, Award, Zap } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
 
 interface ExperienceNode {
   id: number;
@@ -17,50 +17,55 @@ interface ExperienceNode {
 const experience: ExperienceNode[] = [
   {
     id: 1,
-    title: 'HACKAURA 2026 Coordinator',
-    date: 'March 12–13, 2026',
-    content: 'Organized HACKAURA 2026, a 24-hour national-level hackathon at VSMSRKIT Nipani. Led team coordination for 83+ teams and 300+ participants across 5 institutions. Managed registrations, CSV analysis, event logistics, and post-event documentation.',
-    metrics: ['300+ Participants', '83 Teams', '5 Institutions', '24 Hours'],
-    color: '#9D4EDD',
-    glow: 'rgba(157, 78, 221, 0.4)'
+    title: "HACKAURA 2026 Coordinator",
+    date: "March 12–13, 2026",
+    content:
+      "Organized HACKAURA 2026, a 24-hour national-level hackathon at VSMSRKIT Nipani. Led team coordination for 83+ teams and 300+ participants across 5 institutions. Managed registrations, CSV analysis, event logistics, and post-event documentation.",
+    metrics: ["300+ Participants", "83 Teams", "5 Institutions", "24 Hours"],
+    color: "#9D4EDD",
+    glow: "rgba(157, 78, 221, 0.4)",
   },
   {
     id: 2,
-    title: 'Vikram Sarabhai Tech Club — Student Coordinator',
-    date: '2024 – Present',
-    content: 'Student Coordinator at Vikram Sarabhai Tech Club, VSMSRKIT. Organizing technical workshops, hackathons, and skill development programs for students.',
-    metrics: ['Club Leadership', 'Technical Outreach'],
-    color: '#00F0FF',
-    glow: 'rgba(0, 240, 255, 0.4)'
+    title: "Vikram Sarabhai Tech Club — Student Coordinator",
+    date: "2024 – Present",
+    content:
+      "Student Coordinator at Vikram Sarabhai Tech Club, VSMSRKIT. Organizing technical workshops, hackathons, and skill development programs for students.",
+    metrics: ["Club Leadership", "Technical Outreach"],
+    color: "#00F0FF",
+    glow: "rgba(0, 240, 255, 0.4)",
   },
   {
     id: 3,
-    title: 'Algorithmic Trading Development',
-    date: '2025 – Present',
-    content: 'Developed multiple Expert Advisors (EAs) in MQL5 for MetaTrader 5. Built autonomous trading systems with EMA/RSI/Bollinger Band confluence, ATR-adaptive risk management, and multi-symbol support.',
-    tech: ['MQL5', 'MT5', 'Quantitative Analysis'],
-    metrics: ['Prop Trading Challenges', 'Risk Management EAs'],
-    color: '#39FF14',
-    glow: 'rgba(57, 255, 20, 0.4)'
+    title: "Algorithmic Trading Development",
+    date: "2025 – Present",
+    content:
+      "Developed multiple Expert Advisors (EAs) in MQL5 for MetaTrader 5. Built autonomous trading systems with EMA/RSI/Bollinger Band confluence, ATR-adaptive risk management, and multi-symbol support.",
+    tech: ["MQL5", "MT5", "Quantitative Analysis"],
+    metrics: ["Prop Trading Challenges", "Risk Management EAs"],
+    color: "#39FF14",
+    glow: "rgba(57, 255, 20, 0.4)",
   },
   {
     id: 4,
-    title: 'Certification Sprint',
-    date: 'February 10–15, 2026',
-    content: 'Completed 20 professional certifications in 70 days across AWS, Azure, AI/ML, Agentic AI, Frontend Development, and Computer Science fundamentals.',
-    metrics: ['20 Certs', '70 Days'],
-    color: '#FF6B35',
-    glow: 'rgba(255, 107, 53, 0.4)'
+    title: "Certification Sprint",
+    date: "February 10–15, 2026",
+    content:
+      "Completed 20 professional certifications in 70 days across AWS, Azure, AI/ML, Agentic AI, Frontend Development, and Computer Science fundamentals.",
+    metrics: ["20 Certs", "70 Days"],
+    color: "#FF6B35",
+    glow: "rgba(255, 107, 53, 0.4)",
   },
   {
     id: 5,
-    title: 'AIML Undergraduate',
-    date: '2022 – Present (5th Semester)',
-    content: 'Pursuing B.Tech in Artificial Intelligence and Machine Learning at VSM\'s Somashekhar R. Kothiwale Institute of Technology, Nipani, Karnataka.',
-    metrics: ['5th Sem', 'B.Tech AIML'],
-    color: '#FF6B35',
-    glow: 'rgba(255, 107, 53, 0.4)'
-  }
+    title: "AIML Undergraduate",
+    date: "2022 – Present (5th Semester)",
+    content:
+      "Pursuing B.Tech in Artificial Intelligence and Machine Learning at VSM's Somashekhar R. Kothiwale Institute of Technology, Nipani, Karnataka.",
+    metrics: ["5th Sem", "B.Tech AIML"],
+    color: "#FF6B35",
+    glow: "rgba(255, 107, 53, 0.4)",
+  },
 ];
 
 const Experience: React.FC = () => {
@@ -78,11 +83,13 @@ const Experience: React.FC = () => {
           className="text-center mb-24"
         >
           <h2 className="text-3xl md:text-5xl font-bold mb-4 tracking-tighter">
-            EXPERIENCE <span className="text-glow-blue text-primary">HELIX</span>
+            EXPERIENCE{" "}
+            <span className="text-glow-blue text-primary">HELIX</span>
           </h2>
           <div className="w-24 h-1 bg-primary mx-auto mb-8" />
           <p className="text-muted-foreground font-rajdhani">
-            A chronological progression of my technical journey and professional achievements.
+            A chronological progression of my technical journey and professional
+            achievements.
           </p>
         </motion.div>
 
@@ -95,12 +102,12 @@ const Experience: React.FC = () => {
               transition={{ duration: 0.8 }}
               viewport={{ once: true, margin: "-100px" }}
               className={`flex flex-col md:flex-row items-center gap-8 ${
-                idx % 2 === 0 ? 'md:flex-row-reverse' : ''
+                idx % 2 === 0 ? "md:flex-row-reverse" : ""
               }`}
             >
               {/* Content Card */}
               <div className="flex-1 w-full">
-                <div 
+                <div
                   className="relative group p-8 rounded-2xl bg-muted/20 border-2 border-white/5 hover:border-white/10 transition-all duration-500 hover:shadow-2xl overflow-hidden"
                   style={{ boxShadow: `0 0 30px ${node.glow}22` }}
                 >
@@ -111,9 +118,12 @@ const Experience: React.FC = () => {
 
                   <div className="relative z-10">
                     <div className="flex items-center gap-3 mb-4">
-                      <div 
+                      <div
                         className="w-10 h-10 rounded-full flex items-center justify-center shadow-lg"
-                        style={{ backgroundColor: node.color, boxShadow: `0 0 15px ${node.color}` }}
+                        style={{
+                          backgroundColor: node.color,
+                          boxShadow: `0 0 15px ${node.color}`,
+                        }}
                       >
                         <Zap size={20} className="text-background" />
                       </div>
@@ -133,9 +143,9 @@ const Experience: React.FC = () => {
 
                     <div className="flex flex-wrap gap-2">
                       {node.metrics.map((m) => (
-                        <Badge 
-                          key={m} 
-                          variant="secondary" 
+                        <Badge
+                          key={m}
+                          variant="secondary"
                           className="bg-white/5 border-white/10 text-[10px] uppercase font-jetbrains tracking-widest text-muted-foreground"
                         >
                           {m}
@@ -145,9 +155,9 @@ const Experience: React.FC = () => {
                   </div>
 
                   {/* Node Connector Line */}
-                  <div 
+                  <div
                     className={`hidden md:block absolute top-1/2 -translate-y-1/2 w-8 h-[2px] ${
-                      idx % 2 === 0 ? '-right-8' : '-left-8'
+                      idx % 2 === 0 ? "-right-8" : "-left-8"
                     }`}
                     style={{ backgroundColor: node.color }}
                   />
@@ -158,9 +168,16 @@ const Experience: React.FC = () => {
               <div className="relative z-20 flex-shrink-0">
                 <motion.div
                   animate={{ scale: [1, 1.2, 1] }}
-                  transition={{ repeat: Infinity, duration: 4, delay: idx * 0.5 }}
+                  transition={{
+                    repeat: Infinity,
+                    duration: 4,
+                    delay: idx * 0.5,
+                  }}
                   className="w-12 h-12 rounded-full border-4 border-background shadow-xl flex items-center justify-center"
-                  style={{ backgroundColor: node.color, boxShadow: `0 0 30px ${node.color}` }}
+                  style={{
+                    backgroundColor: node.color,
+                    boxShadow: `0 0 30px ${node.color}`,
+                  }}
                 >
                   <div className="w-2 h-2 rounded-full bg-white animate-ping" />
                 </motion.div>
@@ -182,16 +199,16 @@ const Experience: React.FC = () => {
             animate={{
               y: [0, -100, 0],
               opacity: [0, 1, 0],
-              x: [0, Math.sin(i) * 50, 0]
+              x: [0, Math.sin(i) * 50, 0],
             }}
             transition={{
               duration: 5 + Math.random() * 5,
               repeat: Infinity,
-              delay: i * 0.2
+              delay: i * 0.2,
             }}
             style={{
               top: `${Math.random() * 100}%`,
-              left: `${Math.random() * 100}%`
+              left: `${Math.random() * 100}%`,
             }}
           />
         ))}

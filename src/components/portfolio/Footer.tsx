@@ -1,11 +1,11 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { Github, Linkedin, Mail, Twitter, ChevronUp } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import React from "react";
+import { motion } from "framer-motion";
+import { Github, Linkedin, Mail, Twitter, ChevronUp } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const Footer: React.FC = () => {
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
@@ -27,20 +27,49 @@ const Footer: React.FC = () => {
               </span>
             </div>
             <p className="text-muted-foreground font-rajdhani text-sm max-w-xs text-center md:text-left">
-              Building AI agents, full-stack applications, and algorithmic trading systems.
+              Building AI agents, full-stack applications, and algorithmic
+              trading systems.
             </p>
           </div>
 
           <div className="flex flex-col items-center md:items-end gap-4">
             <div className="flex gap-6">
-              <a href="https://github.com/mudassiralladatkhan" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors" aria-label="GitHub Profile"><Github size={20} /></a>
-              <a href="https://www.linkedin.com/in/mudassir-alladatkhan-113b12313" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors" aria-label="LinkedIn Profile"><Linkedin size={20} /></a>
-              <a href="mailto:zainskhan587@gmail.com" className="text-muted-foreground hover:text-primary transition-colors" aria-label="Email Me"><Mail size={20} /></a>
-              <a href="#" className="text-muted-foreground hover:text-primary transition-colors" aria-label="Twitter Profile"><Twitter size={20} /></a>
+              <a
+                href="https://github.com/mudassiralladatkhan"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-primary transition-colors"
+                aria-label="GitHub Profile"
+              >
+                <Github size={20} />
+              </a>
+              <a
+                href="https://www.linkedin.com/in/mudassir-alladatkhan-113b12313"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-primary transition-colors"
+                aria-label="LinkedIn Profile"
+              >
+                <Linkedin size={20} />
+              </a>
+              <a
+                href="mailto:zainskhan587@gmail.com"
+                className="text-muted-foreground hover:text-primary transition-colors"
+                aria-label="Email Me"
+              >
+                <Mail size={20} />
+              </a>
+              <a
+                href="#"
+                className="text-muted-foreground hover:text-primary transition-colors"
+                aria-label="Twitter Profile"
+              >
+                <Twitter size={20} />
+              </a>
             </div>
-            <Button 
-              variant="outline" 
-              size="sm" 
+            <Button
+              variant="outline"
+              size="sm"
               className="border-white/10 hover:border-primary/50 text-xs font-jetbrains uppercase tracking-widest"
               onClick={scrollToTop}
             >
